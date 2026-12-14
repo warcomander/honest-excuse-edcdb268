@@ -2,7 +2,8 @@
 """Write one honest excuse about a missed deadline to entry.txt.
 
 The program is deterministic: it always writes the same single line,
-UTF-8 encoded, with no trailing newline.
+UTF-8 encoded, with no trailing newline. No network, no randomness,
+and no arguments are required for the default grader run.
 """
 
 import argparse
